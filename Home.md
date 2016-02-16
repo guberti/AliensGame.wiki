@@ -1,0 +1,18 @@
+# AliensGame
+(Name change pending)
+
+# Overview
+
+# Stats
+
+# Combat
+
+# Actions
+
+Each turn, after moving, if an alien has not fought, an alien can perform only one of the following actions. It is not necessary to perform an action. An alien should return the action is has chosen as an Action object.
+
+## Valid Actions and their codes
+0. Perform no action
+1. Gain energy
+2. Research technology
+3. Spawn offspring

@@ -19,10 +19,12 @@ The amount of energy that an alien needs to advance to the next level of tech is
 
 The following code is an example of an alien's `getAction` method that will always return that the alien wants to spend the turn researching technology, but only if it has enough energy to do so. Otherwise, the alien will gather energy.
 
-`public Action getAction(AlienAPI api) {`
-`    if (api.energy() > api.tech()) { // Alien must make sure that it has energy left after researching to stay alive`
-`        return new Action(2); // Research tech'
-`    } else {`
-`        return new Action(1); // Accumulate energy`
-`    }`
-`}`
+```
+public Action getAction(AlienAPI api) {
+    if (api.energy() > api.tech()) { // Alien must make sure that it has energy left after researching to stay alive
+        return new Action(2); // Research tech
+    } else {
+        return new Action(1); // Accumulate energy
+    }
+}
+```

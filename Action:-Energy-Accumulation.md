@@ -23,6 +23,8 @@ The amount of energy that an alien obtains by performing this action is determin
 
 The following code is an example of an alien's `getAction` method that will always return that the alien wants to spend the turn accumulating energy.
 
-`public Action getAction(AlienAPI api) {`
-`    return new Action(1);`
-`}`
+```
+public Action getAction(AlienAPI api) {
+    return new Action(1);
+}
+```

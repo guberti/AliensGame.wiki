@@ -1,8 +1,9 @@
-I have picked a name, “Ephemeral”. Besides starting with the letters for Eastside Prep, it also signifies the non-permanent quality of many things, something we hope to observe in the game (most modern garbage collections systems, like in Java and C#, have “ephemeral” generations of objects, just as an example). 
+I have picked a name, “Ephemera”. Besides starting with the letters for Eastside Prep, it also signifies the non-permanent quality of many things, something we hope to observe in the game (most modern garbage collections systems, like in Java and C#, have “ephemeral” generations of objects, just as an example). 
 
 Below is an update on where I want to go with this, and what Gavin will work on during Spring trimester. 
 
 Game: 
+* This will stay our Programming 2 game - and also be the easier game for all of school
 * 3 dimensions (we will get it running with two before we go to three)
 * Map from http://www.atlasoftheuniverse.com/12lys.html. Marnie or I will create list of stars with coordinates
 * Can create on yoga with java64: 200 million object references in array (tested max: 350 million)
@@ -36,9 +37,12 @@ Every alien has a “toString” method in which it converts all of its state in
 * This makes it possible to have long-running games that can be interrupted by a power outage etc. 
 
 
-Long term:
-Map from http://www.atlasoftheuniverse.com/12lys.html
+Long term: "Ephemera: Redshift"
+* More advanced game combining slow and fast travel, real planetary systems, relativistic effects
+* Map from http://www.atlasoftheuniverse.com/12lys.html
 * Units that can simulate interplanetary travel AND interstellar travel are not realistic
-* Would go to 0.1 AU units, or kilometers, and sparse data (tree of actual objects with coordinates)
+* Kilometers, and sparse data (tree of actual objects with coordinates)
 * Acceleration, continuing movement, relativistic effects
-
+* Swarm (aggressive AIs, see Entropius backstory)
+* Transports (with suspended animation) for those who want to start with simpler aliens and not deal with accel/decel
+* Some god-power agents (GSV "You had to go there", single post-human AI on a ship, seeks conflicts and engages aggressors, has supernatural vision)
